@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Xanh+Mono:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
 
 header {
     background-color: #4A780D;
@@ -42,6 +43,15 @@ nav a:hover {
     color: #E9C237;
 }
 
+h1 {
+    font-family: "Special Elite", serif;
+}
+
+p {
+    font-family: "Cinzel", serif;
+    margin: 20px;
+}
+
 /*Index Page*/
 #indexbody {
     background-color: #111225;
@@ -63,9 +73,42 @@ nav a:hover {
 }
 
 #maddy, #lucy, #jaylie, #carter, #sophie, #autumn, #robyn {
-    border: solid #111225 5px;
+    border: solid black 5px;
     border-radius: 5px;
     margin: 10px;
+}
+
+#maddy {
+    background-color: #129143;
+    color:#FFF4CC;
+}
+
+#lucy {
+    background-color: #111225;
+    color:#FFF4CC;
+}
+
+#jaylie {
+    background-color: #4A780D; 
+    color:#FFF4CC;
+}
+
+#carter {
+    background-color: #E9C237;
+    color:#111225;
+}
+
+#sophie {
+    background-color: #FFC1C1;
+    color:#111225;
+}
+
+#robyn {
+    background-color: cadetblue;
+}
+
+#autumn {
+    background-color:lightsalmon;
 }
 
 #credits {
@@ -108,6 +151,8 @@ nav a:hover {
 #obittitle {
     text-align: center;
     margin: 30px;
+    font-family: "Xanh Mono", serif;
+    margin-top: 40px;
 }
 
 #obitpic {
@@ -230,9 +275,11 @@ h4{
     color: #111225;
 }
 
-p {
+#blogtext {
     margin: 20px;
     grid-row: 3;
     grid-column: 1/7;
     color: #111225;
+    font-family: "Xanh Mono", serif;
+    text-indent: 2em;
 }

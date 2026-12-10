@@ -165,7 +165,19 @@ p {
 #obittext, #obitquote {
     margin-left: 10%;
     margin-right: 10%;
-}S
+}
+
+#obitgradpic {
+    width: 500px;
+    margin: 25px;
+    border: solid #111225 5px;
+    border-radius: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
 
 /*As Write as Snow Blog*/
 #blogbody {
